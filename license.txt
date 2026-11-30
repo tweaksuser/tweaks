@@ -1,0 +1,8 @@
+# TWEAKS licenses. Upload this file to the ROOT of the repo (branch main).
+# One ID per line. A customer is allowed when EITHER of their two IDs is listed:
+#   line 1 = Windows ID, line 2 = motherboard ID (the "Copy my IDs" button on the license screen copies both).
+# Listing both is best: a Windows reinstall keeps the motherboard ID working, and a new motherboard keeps the Windows ID working.
+# Optional: a space and an expiry date YYYYMMDD after an ID. Delete the lines to revoke that customer.
+# Lines that start with # are notes and are ignored. Example (not real IDs):
+# 0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF 20271231
+# FEDCBA9876543210FEDCBA9876543210FEDCBA9876543210FEDCBA9876543210 20271231
