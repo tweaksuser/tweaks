@@ -49,27 +49,17 @@ pre{background:var(--field);border:1px solid var(--line);border-radius:9px;paddi
     <label for="nm">Customer name</label>
     <input id="nm" type="text" autocomplete="off" maxlength="60" placeholder="Softdaisy">
 
-    <label for="cid">Customer ID <span class="hint">(from the license screen: Copy my IDs)</span></label>
+    <label for="cid">Customer ID <span class="hint">(ID)</span></label>
     <input id="cid" class="mono" type="text" autocomplete="off" spellcheck="false" placeholder="64 or 128 characters">
 
-    <label for="exp">Expiry date <span class="hint">(optional, leave empty for no expiry)</span></label>
+    <label for="exp">Expiry date <span class="hint">(optional)</span></label>
     <input id="exp" type="date">
 
     <button type="button" class="main" id="go">Add customer</button>
     <div id="msg" role="status"></div>
   </div>
 
-  <details>
-    <summary>What gets written</summary>
-    <pre># Ahmed Khan
-A1B2…(ID)… 20271231
-
-
-# Next customer
-…</pre>
-  </details>
-</main>
-
+  
 <script>
 (function(){
   var OWNER="tweaksuser", REPO="tweaks", FILE="license.txt";
